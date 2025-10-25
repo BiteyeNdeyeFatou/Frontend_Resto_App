@@ -1,0 +1,41 @@
+.home {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  overflow: hidden; /* pour éviter que le ::before dépasse */
+}
+
+/* ✅ Effet de flou sur l'arrière-plan */
+.home::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.4); /* assombrit un peu l’image */
+  backdrop-filter: blur(6px);     /* 👈 flou ici */
+  z-index: 1;
+}
+
+.overlay {
+  position: relative;
+  z-index: 2; /* pour que le contenu reste au-dessus du flou */
+  padding: 40px;
+  border-radius: 15px;
+  text-align: center;
+  color: white;
+}
+
+.content-box {
+  background-color: rgba(255, 255, 255, 0.1); /* léger fond transparent */
+  backdrop-filter: blur(5px); /* flou sur la box aussi (optionnel) */
+  padding: 40px;
+  border-radius: 15px;
+  text-align: center;
+  color: white;
+  margin-top: 20%;  /* ajuste la valeur selon le besoin */
+  max-width: 600px;
+}

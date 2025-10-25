@@ -1,0 +1,121 @@
+/* 🌄 Arrière-plan animé */
+.login-bg {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(-45deg, #f7edb6, #492d03, #492d03, #f7edb6);
+  background-size: 400% 400%;
+  animation: gradientMove 10s ease infinite;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* ✨ Animation du dégradé */
+@keyframes gradientMove {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+/* 🪟 Boîte principale */
+.wrapper {
+  width: 380px;
+  background: rgba(255, 255, 255, 0.15);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 15px;
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+  color: #fff;
+  padding: 40px 30px;
+  text-align: center;
+}
+
+/* 📝 Titre */
+.wrapper h1 {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 25px;
+  color: #fff;
+}
+
+/* ✍️ Inputs */
+.input-box {
+  position: relative;
+  margin-bottom: 20px;
+}
+
+.input-box input {
+  width: 80%;
+  padding: 12px 45px 12px 15px;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  background: transparent;
+  color: #fff;
+  font-size: 15px;
+  outline: none;
+}
+
+.input-box input::placeholder {
+  color: #ddd;
+}
+
+.input-box .icon {
+  position: absolute;
+  right: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #ccc;
+}
+
+/* 🟣 Bouton */
+.wrapper button {
+  width: 100%;
+  background: linear-gradient(90deg, #f7edb6, #492d03);
+  border: none;
+  padding: 12px;
+  border-radius: 10px;
+  font-size: 16px;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: opacity 0.3s ease, transform 0.2s ease;
+}
+
+.wrapper button:hover {
+  opacity: 0.85;
+  transform: scale(1.02);
+}
+
+/* 🔻 Footer */
+.sign_up-link {
+  font-size: 13px;
+  margin-top: 20px;
+  color: #ddd;
+}
+
+/* ✨ Animation fade-in */
+.fade-in {
+  animation: fadeZoom 0.8s ease forwards;
+}
+
+@keyframes fadeZoom {
+  0% {
+    opacity: 0;
+    transform: scale(0.9) translateY(15px);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
